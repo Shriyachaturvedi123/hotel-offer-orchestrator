@@ -1,0 +1,15 @@
+export interface SupplierHotel {
+  hotelId: string;
+  name: string;
+  price: number;
+  city: string;
+  commissionPct: number;
+  supplier: "Supplier A" | "Supplier B";
+}
+
+export interface BestHotel {
+  name: string;
+  price: number;
+  supplier: "Supplier A" | "Supplier B";
+  commissionPct: number;
+}
